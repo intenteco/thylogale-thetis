@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/thylogale-thetis> a eco:MammalSpecimen ;
+    dct:title "Red-necked Pademelon" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/thylogale-thetis#taxon> .

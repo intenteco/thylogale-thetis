@@ -1,0 +1,266 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://ecopunk.org/entity/taxa/thylogale-thetis",
+  "slug": "thylogale-thetis",
+  "title": "Red-necked Pademelon",
+  "source_repo": "eco-intent",
+  "asset_class": "fauna",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -0.0734,
+      0.0,
+      -0.33407
+    ],
+    "aabb_max_m": [
+      0.0734,
+      0.5,
+      0.12325
+    ],
+    "bounding_sphere_m": 0.375,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": false
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/thylogale-thetis-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/thylogale-thetis.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "capsule",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": null,
+      "not_applicable_reason": "Non-occluder asset_class=fauna",
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/thylogale-thetis-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "kinematic_articulated",
+      "mass_kg": 4.5,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_fauna",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 36.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 26,
+      "root_joint_index": 0
+    },
+    "ik_targets": [
+      {
+        "id": "ik_ground_contact",
+        "mode": "terrain_plant"
+      }
+    ],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "PentapedalGrazeCrawl",
+      "clips": {
+        "PentapedalGrazeCrawl": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.175
+        },
+        "SaltatorialHopCruise": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.175
+        },
+        "AlertBipedalEarsScan": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.175
+        },
+        "ShadeRestLying": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.175
+        }
+      }
+    },
+    "not_applicable_reason": null
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_graze_pentapedal",
+        "shape": "sphere",
+        "radius_m": 30.0,
+        "kind": "mammal_trigger"
+      },
+      {
+        "id": "trigger_saltatorial_hop",
+        "shape": "sphere",
+        "radius_m": 30.0,
+        "kind": "mammal_trigger"
+      },
+      {
+        "id": "trigger_roadside_yield",
+        "shape": "sphere",
+        "radius_m": 30.0,
+        "kind": "mammal_trigger"
+      },
+      {
+        "id": "trigger_shade_rest",
+        "shape": "sphere",
+        "radius_m": 30.0,
+        "kind": "mammal_trigger"
+      },
+      {
+        "id": "trigger_inspect_specimen",
+        "shape": "sphere",
+        "radius_m": 30.0,
+        "kind": "mammal_trigger"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "ecopunk:PawOrFlukePlant",
+        "id": "socket_paw_or_fluke",
+        "max_concurrent": 2
+      },
+      {
+        "affordance_iri": "ecopunk:GazeOrigin",
+        "id": "socket_gaze",
+        "max_concurrent": 2
+      },
+      {
+        "affordance_iri": "ecopunk:Forage",
+        "id": "socket_forage",
+        "max_concurrent": 1
+      },
+      {
+        "affordance_iri": "ecopunk:BlowholeOrMuzzle",
+        "id": "socket_blowhole_or_muzzle",
+        "max_concurrent": 1
+      },
+      {
+        "affordance_iri": "ecopunk:InspectableSpecimen",
+        "id": "socket_inspect",
+        "max_concurrent": 4
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/thylogale-thetis-albedo.png",
+      "normal": "dist/thylogale-thetis-normal.png",
+      "orm": "dist/thylogale-thetis-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.call",
+          "entry": "dist/thylogale-thetis-call.qac",
+          "loudness_db_1m": 62.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/thylogale-thetis-field.emf",
+      "m64_entry": "dist/thylogale-thetis-substrate.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/taxon.q42"
+    }
+  }
+}
