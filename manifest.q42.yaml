@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/thylogale-thetis"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/thylogale-thetis"
 "@type": "HypermediaAssetManifest"
 name: "thylogale-thetis"
 slug: "thylogale-thetis"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:3e1802b5f3bf1648777f4089826aca8f1d9b4f01568f596599adbdec70d2279d"
   pre_upgrade_sha256: "3e1802b5f3bf1648777f4089826aca8f1d9b4f01568f596599adbdec70d2279d"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0734, -0.0, -0.3341]
+  aabb_max_m: [0.0734, 0.5, 0.1233]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

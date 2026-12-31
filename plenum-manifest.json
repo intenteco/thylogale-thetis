@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/thylogale-thetis",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/thylogale-thetis",
   "slug": "thylogale-thetis",
   "title": "Red-necked Pademelon",
   "source_repo": "eco-intent",

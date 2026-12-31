@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 299712,
-    "path": "\\\\?\\C:\\github\\eco-intent\\thylogale-thetis\\dist\\thylogale-thetis.10d",
+    "path": "\\/?/<workspace>/eco-intent\\thylogale-thetis/dist\\thylogale-thetis.10d",
     "sha256": "3b0402100f920c7ce5d17fc8ad536bf76fd5cf385ea9a8ffa633d1253274534f"
   },
   "textures": {
