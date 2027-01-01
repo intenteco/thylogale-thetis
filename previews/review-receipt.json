@@ -3,25 +3,25 @@
     "active_harmonic_order": 12,
     "bounds_max": [
       0.07339999824762344,
-      0.5,
-      0.1232530027627945
+      0.5000256896018982,
+      0.12329303473234177
     ],
     "bounds_min": [
       -0.07339999824762344,
-      -1.3124999895808287e-05,
-      -0.3340680003166199
+      -0.000013124999895808287,
+      -0.3340669572353363
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 0.978348970413208,
+    "camera_distance": 0.9784114360809326,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      0.2499934434890747,
-      -0.10540749877691269
+      0.2500062882900238,
+      -0.10538695752620697
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 25,
+    "holo_segment_count": 33,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 0.978348970413208,
+    "requested_camera_distance": 0.9784114360809326,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 21080,
-    "vertex_count": 10592,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 15988,
+    "vertex_count": 8046,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 299712,
-    "path": "\\/?/<workspace>/eco-intent\\thylogale-thetis/dist\\thylogale-thetis.10d",
-    "sha256": "3b0402100f920c7ce5d17fc8ad536bf76fd5cf385ea9a8ffa633d1253274534f"
+    "bytes": 2275776,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\thylogale-thetis\\subd\\export\\thylogale-thetis-pbr.10d",
+    "sha256": "70eff9d80bfd145a7a8651fcc4c4b93e25b9f08be91a13c2519d1342ae4ac0dd"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 268096,
-      "camera_distance_applied": 0.978348970413208,
-      "camera_distance_requested": 0.978348970413208,
+      "bytes": 4789674,
+      "camera_distance_applied": 0.9784114360809326,
+      "camera_distance_requested": 0.9784114360809326,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        0.2499934434890747,
-        -0.10540749877691269
+        0.2500062882900238,
+        -0.10538695752620697
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "2c4b478358fab312b80486edb034cb8243f722d46b1fbcb6a32245625fc13e6e",
+      "sha256": "5884638e09d66946aa1054ee234c8d852262c3a0e4d1e480faee51d5561ea706",
       "width": 2048
     },
     {
-      "bytes": 238953,
-      "camera_distance_applied": 0.978348970413208,
-      "camera_distance_requested": 0.978348970413208,
+      "bytes": 4759726,
+      "camera_distance_applied": 0.9784114360809326,
+      "camera_distance_requested": 0.9784114360809326,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.2499934434890747,
-        -0.10540749877691269
+        0.2500062882900238,
+        -0.10538695752620697
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "1d5789cf14b971b45676483245d28225242566c587ddf12bd53ed579d51f4629",
+      "sha256": "fe2e17f50d7030f1893ff7ef8be5b0bcba40d7edf6ecb53005b63e4a9bd3ffbb",
       "width": 2048
     },
     {
-      "bytes": 211545,
-      "camera_distance_applied": 0.978348970413208,
-      "camera_distance_requested": 0.978348970413208,
+      "bytes": 4764212,
+      "camera_distance_applied": 0.9784114360809326,
+      "camera_distance_requested": 0.9784114360809326,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.2499934434890747,
-        -0.10540749877691269
+        0.2500062882900238,
+        -0.10538695752620697
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "96f76b3e6ef8728fe730e0392fecdc4cab265ad74af9a4ce3ea41726ff27e601",
+      "sha256": "6459cfa12e6e96dd57144f539aa7828a37b93a115cf3bc59166758393e1e12f4",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-23",
-  "slug": "thylogale-thetis",
-  "inspected_by_generator": false
+  ]
 }
