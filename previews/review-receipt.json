@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1354944,
-    "path": "\\\\?\\C:\\github\\eco-intent\\thylogale-thetis\\dist\\thylogale-thetis-pbr.10d",
+    "path": "thylogale-thetis/dist/thylogale-thetis-pbr.10d",
     "sha256": "f140bff5441860c580ebd5654c7a23f822cb46d512db67ec94b21570944b45cb"
   },
   "textures": {
     "asset_key": "outputs/thylogale-thetis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\thylogale-thetis\\dist\\thylogale-thetis.hmc",
+    "hmc_path": "thylogale-thetis/dist/thylogale-thetis.hmc",
     "hmc_sha256": "ed639e4204db3481fcf4679c811df101ea6319265327914646c84cfd582b5b53",
     "requested": 2,
     "resident": 2
