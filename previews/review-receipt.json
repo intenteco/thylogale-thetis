@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 4.031492710113525,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1354944,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_thylogale-thetis_g3hjs87_\\thylogale-thetis-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\thylogale-thetis\\dist\\thylogale-thetis-pbr.10d",
     "sha256": "f140bff5441860c580ebd5654c7a23f822cb46d512db67ec94b21570944b45cb"
   },
   "textures": {
     "asset_key": "outputs/thylogale-thetis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_thylogale-thetis_g3hjs87_\\stage\\thylogale-thetis.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\thylogale-thetis\\dist\\thylogale-thetis.hmc",
     "hmc_sha256": "ed639e4204db3481fcf4679c811df101ea6319265327914646c84cfd582b5b53",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 5122518,
+      "bytes": 753620,
       "camera_distance_applied": 4.031492710113525,
       "camera_distance_requested": 4.031492710113525,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "f646831db57d72fc4fbaf838a8f05f56664f5579cba2a08be5919abd62a97f9f",
-      "width": 2048
+      "height": 768,
+      "sha256": "6b89f71c6fa0ee1b21bc53bb5161303b3253542f0fc538909e19d5592f9a85db",
+      "width": 768
     },
     {
-      "bytes": 5114180,
+      "bytes": 756072,
       "camera_distance_applied": 4.031492710113525,
       "camera_distance_requested": 4.031492710113525,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "227316905740bcd95123006d0a2eeed5c8771fbf0315fe1747663a8af88e09b9",
-      "width": 2048
+      "height": 768,
+      "sha256": "6d37d18b0d0bc4815b95e7e93f728ed5341f351012645a3e352cf6c020857d56",
+      "width": 768
     },
     {
-      "bytes": 4927264,
+      "bytes": 717229,
       "camera_distance_applied": 4.031492710113525,
       "camera_distance_requested": 4.031492710113525,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "50750d1ac8868108c6e002d78cb8e95081b7e9ee0f59c89d40df1000adb41b9a",
-      "width": 2048
+      "height": 768,
+      "sha256": "ec85151a813c2a8e512e15bbec4a91e919d42baf50d33e9a01f98ab5a81e1f91",
+      "width": 768
     }
   ]
 }
